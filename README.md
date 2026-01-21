@@ -1,0 +1,2 @@
+# StockMarketMovementPrediction
+Code script for the research paper A HYBRID SENTIMENT ANALYSIS MODEL FOR ENHANCED STOCK MARKET MOVEMENT PREDICTIONS
